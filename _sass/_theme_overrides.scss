@@ -28,9 +28,14 @@ html[data-theme="dark"] {
   object-fit: cover;
 }
 
-.profile .more-info p {
-  display: block;
-  margin: 0;
+.profile .more-info {
+  font-family: inherit;
+  font-size: inherit;
+
+  p {
+    display: block;
+    margin: 0;
+  }
 }
 
 .post-header .post-title {
@@ -48,4 +53,37 @@ html[data-theme="dark"] {
 }
 .text-sky-blue {
   color: #00a9f1 !important;
+}
+
+.publications-page h2.bibliography {
+  color: #000;
+}
+
+.projects .card {
+  background-color: var(--global-bg-color);
+  border: 0;
+  box-shadow: none;
+  outline: 1px solid transparent;
+  outline-offset: 4px;
+
+  &:hover,
+  &:focus-within {
+    outline-color: var(--global-theme-color);
+  }
+
+  .card-body {
+    padding: 0;
+  }
+
+  .card-title {
+    font-size: inherit;
+    line-height: inherit;
+    font-weight: bolder;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+.projects a:focus-visible .card {
+  outline-color: var(--global-theme-color);
 }

@@ -11,6 +11,7 @@ profile:
   more_info: >
     <p><a href="https://www.linkedin.com/in/kristian-c-popov/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
     <p><a href="https://scholar.google.com/citations?hl=en&authuser=1&user=EjXDOrcAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
+    <p><a href="https://github.com/kris-popov" target="_blank" rel="noopener noreferrer">GitHub</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -39,6 +40,3 @@ I am interested in creating algorithms that enable and robots to act in the worl
 Read more about my research interests in my <a href="{{ '/research-statement/' | relative_url }}"><strong class="text-hot-pink">research statement</strong></a>.
 {% endcomment %}
 
-<!-- I am also interested in governance, political theory, history, and in studying how we might ensure a safe and sustainable rollout of robotic and intelligent systems in a way that that is beneficial for humanity (what I believe to be the most pressing issue of today). -->
-
-<p style="color: #e53935;">This site is currently being migrated, so the Projects tab is not available yet. Please check back soon!</p>

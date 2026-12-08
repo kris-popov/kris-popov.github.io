@@ -1,0 +1,16 @@
+<video
+  class="{{ include.class }}"
+  src="{{ include.project.preview_video | relative_url }}"
+  {% if include.project.img %}
+    poster="{{ include.project.img | relative_url }}"
+  {% endif %}
+  autoplay
+  muted
+  loop
+  playsinline
+  preload="metadata"
+  width="800"
+  height="800"
+  style="width: 100%; height: auto;"
+  aria-label="{{ include.project.title | escape }} project preview"
+></video>

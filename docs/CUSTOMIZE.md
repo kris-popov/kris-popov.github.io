@@ -514,6 +514,23 @@ Note that `posts` is also a collection, but it is a default collection created a
 
 You can create new projects by adding new Markdown files in the [\_projects](../_projects/) directory. The easiest way to do this is to copy an existing project and modify it.
 
+For this site, start by editing [`_projects/quadmag.md`](../_projects/quadmag.md). Update its title, description, and body, and optionally add
+`img: assets/img/your-project.jpg` for a thumbnail. Projects with `featured: true` also appear in the home page's **featured projects** section.
+Set `featured: false` to show a project only on the projects page. The `importance` value controls ordering, with lower numbers first.
+
+Use a YAML literal block (`|-`) for a multiline description. Indent each line with two spaces:
+
+```yaml
+description: |-
+  First line of the project description.
+  Second line of the description.
+
+  A new paragraph after a blank line.
+```
+
+Line breaks and blank lines are preserved in project previews on both the home page and the projects page.
+Use `|-` rather than `>`; YAML's `>` folds line breaks into spaces.
+
 ## Adding some news
 
 You can add news in the about page by adding new Markdown files in the [\_news](../_news/) directory. There are currently two types of news: inline news and news with a link. News with a link take you to a new page while inline news are displayed directly in the about page. The easiest way to create yours is to copy an existing news and modify it.

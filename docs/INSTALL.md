@@ -68,6 +68,36 @@ git clone git@github.com:<your-username>/<your-repo-name>.git
 
 See [Local setup using Docker](#local-setup-using-docker-recommended) or other sections below for local development options.
 
+For this site's existing checkout, install Ruby dependencies once (and again after changes to `Gemfile` or `Gemfile.lock`):
+
+```bash
+cd /home/kpopov/kris-popov.github.io
+bundle install
+```
+
+Build and preview with automatic rebuilding as you edit:
+
+```bash
+source .venv/bin/activate
+bundle exec jekyll serve --livereload
+```
+
+The existing `.venv` supplies Jupyter for the site's notebook demo. On a fresh checkout, create it with
+`python3 -m venv .venv`, then run `source .venv/bin/activate` and `python -m pip install jupyter nbconvert` once.
+
+Open `http://localhost:4000/` (projects: `http://localhost:4000/projects/`). Stop the server with `Ctrl+C`.
+This personal site uses the empty `baseurl` in `_config.yml`, so no `/al-folio` prefix is needed.
+Restart the server after changing `_config.yml`.
+
+For a build without a preview server:
+
+```bash
+source .venv/bin/activate
+bundle exec jekyll build
+```
+
+The generated website is written to `_site/`.
+
 ## Local setup on Windows
 
 If you are using Windows, it is **highly recommended** to use [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/install), which is a compatibility layer for running Linux on top of Windows. You can follow [these instructions](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support) to install WSL and Ubuntu on your machine. You only need to go up to the step 4 of the tutorial (you don't have to enable the optional `systemd` nor the graphical applications), and then you can follow the instructions below to install docker. You can install docker natively on Windows as well, but it has been having some issues as can be seen in [#1540](https://github.com/alshedivat/al-folio/issues/1540), [#2007](https://github.com/alshedivat/al-folio/issues/2007).
