@@ -37,5 +37,5 @@ I am interested in creating algorithms that enable and robots to act in the worl
 <!-- What drives my interest in robotics is a desire to see robots deployed around homes and workplaces to make living easier for people. Whether it be by assisting with household chores and cooking or through their deployment in farming and construction, I believe that robots can be strategically utilized to increase human well-being. -->
 
 {% comment %}
-Read more about my research interests in my <a href="{{ '/research-statement/' | relative_url }}"><strong class="text-hot-pink">research statement</strong></a>.
+Read more about my research interests in my <a href="{{ '/research-statement/' | relative_url }}"><strong class="text-salmon">research statement</strong></a>.
 {% endcomment %}
