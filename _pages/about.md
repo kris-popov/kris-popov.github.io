@@ -39,4 +39,3 @@ I am interested in creating algorithms that enable and robots to act in the worl
 {% comment %}
 Read more about my research interests in my <a href="{{ '/research-statement/' | relative_url }}"><strong class="text-hot-pink">research statement</strong></a>.
 {% endcomment %}
-
