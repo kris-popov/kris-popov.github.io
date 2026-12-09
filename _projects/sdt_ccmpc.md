@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Chance-Constrained NMPC with Signed-Distance Tightening
-description: Covariance-aware obstacle avoidance for a quadrotor under Gaussian process noise.
+description: Obstacle avoidance for a quadrotor under Gaussian process noise using signed distance fields.
 permalink: /projects/sdt_ccmpc/
 importance: 2
 featured: true
